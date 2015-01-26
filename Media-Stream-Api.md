@@ -6,3 +6,7 @@ Currently available functions are
 * ImprocStream(Video_ID,Canvas_ID,require_video,require_audio)
 * getStream()
 * draw()
+* close()
+
+// experimental
+working on RTCPeer in same video get 
